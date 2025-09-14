@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+torch
+torchvision
+scikit-learn
+pyarrow
+scipy
